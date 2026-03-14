@@ -54,7 +54,7 @@ GitHub – Version control and project documentation
 
 🔄 Project Workflow
 
-1️⃣ Data Cleaning (Python)
+1️⃣ Data Cleaning 
 
 Removed missing and inconsistent values
 
